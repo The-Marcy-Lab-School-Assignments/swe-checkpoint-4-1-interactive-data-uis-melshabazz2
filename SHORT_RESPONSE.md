@@ -12,12 +12,17 @@ Functions like `fetch()` are "asynchronous". Explain what that means and why it 
 
 **Your Answer:**
 
+- Asynchronous code allows a program to start a task, like an API request with `fetch()`, without pausing the rest of the program. Instead of blocking the call stack, fetch() returns a Promise, and the result is handled later using `.then()` or `async/await`.
+
+- This is important in JavaScript because it runs on a single-threaded event loop. If tasks like network requests were synchronous, the UI would freeze while waiting for a response. Asynchronous code makes applications more responsive and allows multiple operations to happen without blocking the main thread.
+
 
 ## Question 2: GET vs. POST
 
 What is the difference between a `GET` request and a `POST` request? Provide examples in real world applications where each might be used under the hood?
 
 **Your Answer:**
+- Asynchronous code allows a program to start a task, like an API request with fetch(), without pausing the rest of the program. Instead of blocking the call stack, fetch() returns a Promise, and the result is handled later using .then() or async/await.
 
 
 ## Question 3: What is Vite and Why Use It?
@@ -25,4 +30,8 @@ What is the difference between a `GET` request and a `POST` request? Provide exa
 What is Vite? What problem does it solve? And are there alternatives?
 
 **Your Answer:**
+
+- Vite is a modern frontend build tool and development server. During development, it uses native ES modules to serve files on demand instead of bundling everything first, which makes startup time much faster.
+
+- It solves the slow build and reload times that older tools like Webpack can have, especially in larger projects. For production, Vite uses Rollup to create optimized bundles. Alternatives include Webpack and Parcel, but Vite is popular because it improves the developer experience and performance.
 
